@@ -2,7 +2,7 @@
 """Uji Open vSwitch dengan variasi host aktif. Jalankan: sudo python3 uji.py"""
 import subprocess as sp, json, random, csv, time, re
 
-ULANG = 1          # uji coba: 1, pengujian penuh: 30
+ULANG = 30          # uji coba: 1, pengujian penuh: 30
 HOST = (4, 8, 16, 32)
 BEBAN = (10, 100, 500)   # Mbps per pasangan
 DURASI = 30        # detik
