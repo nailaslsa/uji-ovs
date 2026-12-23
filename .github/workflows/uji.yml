@@ -16,7 +16,7 @@ jobs:
         run: (lsb_release -d; uname -r; lscpu; free -h; ovs-vsctl --version; iperf3 --version) | tee spesifikasi.txt
       - name: Uji
         run: |
-          sed -i 's/100, 500/50, 100/' uji.py
+          sed -i 's/10, 100, 500/100, 500, 1000/' uji.py
           sudo python3 uji.py
       - uses: actions/upload-artifact@v4
         if: always()
